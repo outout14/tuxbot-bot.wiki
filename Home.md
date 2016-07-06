@@ -20,7 +20,7 @@ Bienvenue dans le Wiki de Radis !
 * :point_right: Le token
 
 ## :hamburger: Méthode Food
-* :point_right: Ajouter Radis sur son serveur discord
+* :point_right: [Ajouter Radis sur son serveur discord](https://github.com/outout14/radis-bot/wiki/Ajouter-Radis-sur-son-serveur-discord)
 
 ##:link: Liens utiles : 
 * :point_right: [Github de discord.py](https://github.com/Rapptz/discord.py) 
