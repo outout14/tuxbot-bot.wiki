@@ -4,8 +4,8 @@ Bienvenue dans le Wiki de Radis !
 > Radis, le fun avant tout :smile: 
 
 :information_source: Il existe plusieurs façons d'avoir Radis sur son serveur ! 
-* :rose: [La méthode Jardinier, plus difficile à mettre en place mais configurable.](https://github.com/outout14/radis-bot/wiki/Home/_edit#high_brightness-m%C3%A9thode-jardinier)
-* :bust_in_silhouette: [La méthode Food, facile à mettre en place mais que vous ne pouvez pas configurer.](https://github.com/outout14/radis-bot/wiki/Home/_edit#hamburger-m%C3%A9thode-food)
+* :rose: [La méthode Jardinier, plus difficile à mettre en place mais configurable.](https://github.com/outout14/radis-bot/wiki/Home/wiki#high_brightness-m%C3%A9thode-jardinier)
+* :bust_in_silhouette: [La méthode Food, facile à mettre en place mais que vous ne pouvez pas configurer.](https://github.com/outout14/radis-bot/wiki#hamburger-m%C3%A9thode-food)
 
 
 
