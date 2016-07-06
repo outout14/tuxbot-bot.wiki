@@ -11,7 +11,7 @@ Bienvenue dans le Wiki de Radis !
 
 ## :high_brightness: Méthode Jardinier
 :books: Sommaire : 
-* :point_right: Etape 1 : Installer les dépendances
+* :point_right: Etape 1 : [Installer les dépendances](https://github.com/outout14/radis-bot/wiki/Installer-ses-d%C3%A9pendences)
 * :point_right: Etape 2 : Configurer Radis
 * :point_right: Etape 3 : L'ajouter sur son serveur
 * :point_right: Etape 4 : Le lancer
