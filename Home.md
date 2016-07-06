@@ -13,7 +13,8 @@ Bienvenue dans le Wiki de Radis !
 :books: Sommaire : 
 * :point_right: Etape 1 : Installer les dépendances
 * :point_right: Etape 2 : Configurer Radis
-* :point_right: Etape 3 : Le lancer
+* :point_right: Etape 3 : L'ajouter sur son serveur
+* :point_right: Etape 4 : Le lancer
 
 :information_source: Informations tierses : 
 * :point_right: Le prefix 
